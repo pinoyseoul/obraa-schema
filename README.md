@@ -1,5 +1,7 @@
 # obraa-schema
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25638337.svg)](https://doi.org/10.5281/zenodo.25638337)
+
 JSON Schema definitions, DataCite 4.6 SSSOM crosswalk, and validated manifest examples for OBRAA Asset Authenticity and Rights Manifests (`v1.0`).
 
 - Canonical `$id`: `https://obraa.org/schemas/obraa-asset-v1.0.json`
