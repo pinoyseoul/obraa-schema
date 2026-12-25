@@ -1,0 +1,132 @@
+{
+  "$schema": "https://obraa.org/schemas/obraa-asset-v1.0.json",
+  "pid": "ark:35919/v1manila2026",
+  "scheme": "ark",
+  "concept_pid": "ark:35919/v1manila2026",
+  "version": 1,
+  "status": "active",
+  "related_pids": [
+    {
+      "scheme": "isan",
+      "identifier": "isan:0000-0003-F322-0000-E-0000-0000-W",
+      "relation": "sameAs"
+    },
+    {
+      "scheme": "eidr",
+      "identifier": "10.5240/1234-5678-90AB-CDEF-1234-G",
+      "relation": "sameAs"
+    }
+  ],
+  "resource_type": "Audiovisual",
+  "access_rights": "restricted",
+  "access_rights_uri": "http://purl.org/coar/access_right/c_16ec",
+  "embargo_until": null,
+  "title": "Harbor Lights at Low Tide (Archival Festival Cut)",
+  "description": "Independent documentary short filmed on location in Manila Bay, preserved with C2PA provenance and explicit AI training opt-out.",
+  "release_date": "2026-06-20",
+  "language": "en",
+  "publisher": "Archipelago Documentary Collective",
+  "published_in": "Southeast Asian Moving Image Archive",
+  "url": "https://archive.example.org/s/film/item/104",
+  "portal_url": "https://obraa.org/dx/ark:35919/v1manila2026",
+  "creators": [
+    {
+      "name": "Marco Reyes",
+      "type": "person",
+      "isni": "0000000121032683",
+      "affiliation": {
+        "name": "Archipelago Documentary Collective",
+        "isni": "000000012156142X"
+      }
+    },
+    {
+      "name": "Hana Kim",
+      "type": "person",
+      "orcid": "0000-0001-5109-3700"
+    }
+  ],
+  "rights": {
+    "holder": "Archipelago Documentary Collective",
+    "status": "all_rights_reserved",
+    "license": "All Rights Reserved",
+    "tdm_reservation": true,
+    "tdm_policy_url": "https://obraa.org/.well-known/tdmrep.json"
+  },
+  "ai_disclosure": "none",
+  "title_chain": {
+    "allocation_mode": "shared",
+    "holders": [
+      {
+        "holder_id": "isni:0000000121032683",
+        "name": "Marco Reyes",
+        "control_percentage": 60
+      },
+      {
+        "holder_id": "orcid:0000-0001-5109-3700",
+        "name": "Hana Kim",
+        "control_percentage": 40
+      }
+    ],
+    "transfers": [
+      {
+        "sequence": 1,
+        "type": "initial_registration",
+        "from_party_id": null,
+        "to_party_id": "isni:0000000121032683",
+        "reason": "Initial co-production registration",
+        "timestamp": "2026-06-20T14:30:00Z",
+        "deed_sha256": null
+      }
+    ]
+  },
+  "royalty_allocation": [
+    {
+      "payee_id": "isni:0000000121032683",
+      "payee_class": "creator_share",
+      "role": "Director",
+      "share_percentage": 60,
+      "has_voting_control": true,
+      "assent_status": "accepted"
+    },
+    {
+      "payee_id": "orcid:0000-0001-5109-3700",
+      "payee_class": "creator_share",
+      "role": "Cinematographer",
+      "share_percentage": 40,
+      "has_voting_control": true,
+      "assent_status": "accepted"
+    }
+  ],
+  "integrity": {
+    "sha256": "d47a1e9c3b50f8a2e6d1c9b4a7f0e3c82b5d9a1f6e4c0b8d3a7f2e5c9b1d4a86",
+    "c2pa_generator": "Adobe Premiere Pro 25.0 (C2PA 2.1)",
+    "registered_at": "2026-06-20T14:30:00Z",
+    "canonicalization": "RFC-8785-JCS",
+    "digest_standard": "RFC-9530",
+    "signature_suite": "ed25519",
+    "verified": true,
+    "resolver_url": "https://n2t.net/ark:35919/v1manila2026",
+    "metadata_url": "https://obraa.org/api/manifest/ark:35919/v1manila2026.json",
+    "certificate_url": "https://dx.obraa.org/ark:35919/v1manila2026?view=certificate",
+    "archive_status": "archived",
+    "archive_item_url": "https://archive.org/details/obraa-ark-35919-v1manila2026",
+    "archive_screenshot_url": null,
+    "archive_captured_at": "2026-06-20T14:31:55Z",
+    "failover_url": "https://web.archive.org/web/https://archive.example.org/s/film/item/104"
+  },
+  "versions": [
+    {
+      "version": 1,
+      "change_type": "genesis",
+      "sha256": "d47a1e9c3b50f8a2e6d1c9b4a7f0e3c82b5d9a1f6e4c0b8d3a7f2e5c9b1d4a86",
+      "commit_hash": "b2c3d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef012",
+      "parent_commit_hash": null,
+      "downstream_pid": "isan:0000-0003-F322-0000-E-0000-0000-W",
+      "release_url": "https://archive.example.org/s/film/item/104",
+      "release_stage": "published",
+      "c2pa_generator": "Adobe Premiere Pro 25.0 (C2PA 2.1)",
+      "changelog": "Festival master cut registration",
+      "created_at": "2026-06-20T14:30:00Z"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "obraa-schema",
+  "version": "1.0.0",
+  "description": "Public JSON Schema (2020-12 and MSCR draft-04) and validated examples for OBRAA Asset Authenticity and Rights Manifests.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    "./v1.0": "./schemas/obraa-asset-v1.0.json",
+    "./v1.0/draft04": "./schemas/obraa-asset-v1.0.draft04.json"
+  },
+  "homepage": "https://obraa.org/schemas/obraa-asset-v1.0.json",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pinoyseoul/obraa-schema.git"
+  },
+  "keywords": [
+    "obraa",
+    "json-schema",
+    "persistent-identifier",
+    "ark",
+    "doi",
+    "datacite",
+    "c2pa",
+    "tdm-reservation",
+    "fair",
+    "pidmr"
+  ],
+  "files": [
+    "schemas",
+    "examples",
+    "crosswalks",
+    "CHANGELOG.md",
+    "LICENSE",
+    "README.md",
+    "codemeta.json"
+  ],
+  "scripts": {
+    "test": "node tests/validate.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-draft-04": "^1.0.0",
+    "ajv-formats": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

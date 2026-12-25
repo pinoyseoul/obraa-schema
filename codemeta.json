@@ -1,0 +1,20 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "obraa-schema",
+  "version": "1.0.0",
+  "description": "Public JSON Schema (draft/2020-12 and flat draft-04 companion) and validated examples for OBRAA Asset Authenticity and Rights Manifests.",
+  "license": "https://spdx.org/licenses/Apache-2.0",
+  "codeRepository": "https://github.com/pinoyseoul/obraa-schema",
+  "url": "https://obraa.org/schemas/obraa-asset-v1.0.json",
+  "keywords": [
+    "json-schema",
+    "persistent-identifier",
+    "ark",
+    "doi",
+    "datacite",
+    "c2pa",
+    "tdm-reservation",
+    "fair"
+  ]
+}

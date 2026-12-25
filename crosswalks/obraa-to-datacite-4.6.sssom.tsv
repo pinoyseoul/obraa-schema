@@ -1,0 +1,28 @@
+# curie_map:
+#   obraa: https://obraa.org/schemas/obraa-asset-v1.0.json#
+#   datacite: https://schema.datacite.org/meta/kernel-4.6/metadata.xsd#
+#   dcterms: http://purl.org/dc/terms/
+#   coar: http://purl.org/coar/access_right/
+#   tdm: http://www.w3.org/ns/tdmrep#
+#   skos: http://www.w3.org/2004/02/skos/core#
+#   semapv: https://w3id.org/semapv/vocab/
+# mapping_set_id: https://obraa.org/schemas/crosswalks/obraa-to-datacite-4.6.sssom.tsv
+# mapping_set_title: OBRAA Asset v1.0 to DataCite 4.6 and Dublin Core Crosswalk
+# license: https://creativecommons.org/publicdomain/zero/1.0/
+subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification	comment
+obraa:pid	Persistent Identifier	skos:exactMatch	datacite:identifier	DataCite Identifier	semapv:ManualMappingCuration	Canonical PID across 12 supported schemes (ARK, DOI, Handle, EIDR, ISAN, ISRC, ISMN, ISBN, ISSN, SWHID, URN, arXiv)
+obraa:related_pids	Related PIDs	skos:closeMatch	datacite:relatedIdentifiers	DataCite RelatedIdentifiers	semapv:ManualMappingCuration	Maps sameAs, isIdenticalTo, and isVersionOf across external registries
+obraa:resource_type	Resource Type	skos:exactMatch	datacite:resourceTypeGeneral	DataCite resourceTypeGeneral	semapv:ManualMappingCuration	DataCite 4.6 controlled vocabulary extended with Patent
+obraa:title	Title	skos:exactMatch	datacite:titles	DataCite Titles	semapv:ManualMappingCuration	Also maps to dcterms:title
+obraa:description	Description	skos:exactMatch	datacite:descriptions	DataCite Descriptions	semapv:ManualMappingCuration	Abstract or plain-text description; maps to dcterms:description
+obraa:release_date	Release Date	skos:closeMatch	datacite:dates	DataCite Issued Date	semapv:ManualMappingCuration	ISO 8601 date (YYYY-MM-DD); maps to dcterms:issued
+obraa:language	Language	skos:exactMatch	datacite:language	DataCite Language	semapv:ManualMappingCuration	IETF BCP 47 language tag
+obraa:publisher	Publisher	skos:exactMatch	datacite:publisher	DataCite Publisher	semapv:ManualMappingCuration	Also maps to dcterms:publisher
+obraa:version	Version	skos:exactMatch	datacite:version	DataCite Version	semapv:ManualMappingCuration	Integer version number (1, 2, ...)
+obraa:creators	Creators	skos:exactMatch	datacite:creators	DataCite Creators	semapv:ManualMappingCuration	Includes ORCID, ISNI, and affiliation (ROR, ISNI, Wikidata, LEI)
+obraa:rights.license	License	skos:exactMatch	datacite:rightsList	DataCite RightsList	semapv:ManualMappingCuration	SPDX license identifier or rights statement
+obraa:access_rights_uri	Access Rights URI	skos:exactMatch	coar:access_right	COAR Access Rights	semapv:ManualMappingCuration	Standard COAR controlled vocabulary URI (open, restricted, embargoed, metadata_only)
+obraa:rights.tdm_reservation	TDM Reservation	skos:exactMatch	tdm:reservation	W3C TDMRep Reservation	semapv:ManualMappingCuration	Boolean opt-out aligned with HTTP TDM-Reservation header
+obraa:rights.tdm_policy_url	TDM Policy URL	skos:exactMatch	tdm:policy	W3C TDMRep Policy	semapv:ManualMappingCuration	URI pointing to machine-readable TDM policy
+obraa:url	Host URL	skos:closeMatch	dcterms:identifier	Landing Page URL	semapv:ManualMappingCuration	Canonical host landing page or release address
+obraa:integrity.sha256	SHA-256 Digest	skos:relatedMatch	datacite:descriptions	TechnicalInfo Digest	semapv:ManualMappingCuration	64-char hex SHA-256 aligned with RFC 9530 Content-Digest

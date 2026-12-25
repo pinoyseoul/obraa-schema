@@ -1,0 +1,233 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "id": "https://obraa.org/schemas/obraa-asset-v1.0.draft04.json",
+  "title": "OBRAA Asset Authenticity and Rights Manifest (Draft-04 Companion)",
+  "description": "Flat JSON Schema draft-04 companion for EOSC MSCR compatibility, matching https://obraa.org/schemas/obraa-asset-v1.0.json without combinators (allOf, oneOf, anyOf, not).",
+  "type": "object",
+  "required": [
+    "pid",
+    "scheme",
+    "version",
+    "concept_pid",
+    "status",
+    "resource_type",
+    "access_rights",
+    "title",
+    "release_date",
+    "creators",
+    "rights",
+    "ai_disclosure",
+    "title_chain",
+    "integrity"
+  ],
+  "properties": {
+    "$schema": { "type": "string", "format": "uri" },
+    "pid": { "type": "string" },
+    "scheme": {
+      "type": "string",
+      "enum": ["ark", "doi", "handle", "eidr", "isan", "isrc", "ismn", "isbn", "issn", "swhid", "urn", "arxiv"]
+    },
+    "concept_pid": { "type": "string" },
+    "version": { "type": "integer", "minimum": 1 },
+    "status": { "type": "string", "enum": ["active", "withdrawn"] },
+    "withdrawal": {
+      "type": "object",
+      "properties": {
+        "reason": { "type": "string" },
+        "withdrawn_at": { "type": "string", "format": "date-time" }
+      }
+    },
+    "related_pids": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["scheme", "identifier", "relation"],
+        "properties": {
+          "scheme": { "type": "string" },
+          "identifier": { "type": "string" },
+          "relation": { "type": "string", "enum": ["sameAs", "isIdenticalTo", "isVersionOf"] }
+        }
+      }
+    },
+    "resource_type": {
+      "type": "string",
+      "enum": [
+        "Audiovisual", "Award", "Book", "BookChapter", "Collection", "ComputationalNotebook",
+        "ConferencePaper", "ConferenceProceeding", "DataPaper", "Dataset", "Dissertation",
+        "Event", "Image", "Instrument", "InteractiveResource", "Journal", "JournalArticle",
+        "Model", "OutputManagementPlan", "Patent", "PeerReview", "PhysicalObject", "Preprint",
+        "Project", "Report", "Service", "Software", "Sound", "Standard", "StudyRegistration",
+        "Text", "Workflow", "Other"
+      ]
+    },
+    "access_rights": {
+      "type": "string",
+      "enum": ["open", "restricted", "embargoed", "metadata_only"]
+    },
+    "access_rights_uri": { "type": "string", "format": "uri" },
+    "embargo_until": { "type": ["string", "null"] },
+    "title": { "type": "string" },
+    "description": { "type": "string" },
+    "release_date": { "type": "string" },
+    "language": { "type": "string" },
+    "publisher": { "type": "string" },
+    "published_in": { "type": "string" },
+    "url": { "type": ["string", "null"] },
+    "portal_url": { "type": "string", "format": "uri" },
+    "creators": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "type"],
+        "properties": {
+          "name": { "type": "string" },
+          "type": { "type": "string", "enum": ["person", "organization"] },
+          "orcid": { "type": "string" },
+          "isni": { "type": "string" },
+          "affiliation": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "ror": { "type": "string" },
+              "isni": { "type": "string" },
+              "wikidata": { "type": "string" },
+              "lei": { "type": "string", "pattern": "^[0-9A-Z]{20}$" }
+            }
+          }
+        }
+      }
+    },
+    "rights": {
+      "type": "object",
+      "required": ["status", "tdm_reservation"],
+      "properties": {
+        "holder": { "type": "string" },
+        "status": {
+          "type": "string",
+          "enum": ["all_rights_reserved", "open_license", "public_domain", "reverted"]
+        },
+        "license": { "type": ["string", "null"] },
+        "tdm_reservation": { "type": "boolean" },
+        "tdm_policy_url": { "type": "string", "format": "uri" }
+      }
+    },
+    "ai_disclosure": {
+      "type": "string",
+      "enum": ["none", "editorial_assist", "computational_tool", "synthetic"]
+    },
+    "title_chain": {
+      "type": "object",
+      "required": ["holders", "transfers"],
+      "properties": {
+        "allocation_mode": { "type": "string", "enum": ["sole", "shared", "consortium"] },
+        "holders": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["holder_id", "name", "control_percentage"],
+            "properties": {
+              "holder_id": { "type": "string" },
+              "name": { "type": "string" },
+              "lei": { "type": "string", "pattern": "^[0-9A-Z]{20}$" },
+              "control_percentage": { "type": "number", "minimum": 0, "maximum": 100 }
+            }
+          }
+        },
+        "transfers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["sequence", "type", "to_party_id", "timestamp"],
+            "properties": {
+              "sequence": { "type": "integer", "minimum": 1 },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "initial_registration",
+                  "work_for_hire",
+                  "assignment",
+                  "sale_or_merger",
+                  "foreclosure",
+                  "court_order",
+                  "public_domain_reversion"
+                ]
+              },
+              "from_party_id": { "type": ["string", "null"] },
+              "to_party_id": { "type": "string" },
+              "transferred_by_orcid": { "type": "string" },
+              "reason": { "type": "string" },
+              "timestamp": { "type": "string", "format": "date-time" },
+              "deed_sha256": { "type": ["string", "null"], "pattern": "^[a-f0-9]{64}$" }
+            }
+          }
+        }
+      }
+    },
+    "royalty_allocation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["payee_id", "payee_class", "share_percentage", "has_voting_control"],
+        "properties": {
+          "payee_id": { "type": "string" },
+          "payee_class": { "type": "string", "enum": ["creator_share", "title_holder_share", "passive_royalty_unit"] },
+          "role": { "type": "string" },
+          "share_percentage": { "type": "number", "minimum": 0, "maximum": 100 },
+          "has_voting_control": { "type": "boolean" },
+          "assent_status": { "type": "string", "enum": ["pending", "accepted", "disputed"] },
+          "agreement_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+        }
+      }
+    },
+    "integrity": {
+      "type": "object",
+      "required": ["verified", "registered_at"],
+      "properties": {
+        "sha256": { "type": ["string", "null"], "pattern": "^[a-f0-9]{64}$" },
+        "c2pa_generator": { "type": ["string", "null"] },
+        "registered_at": { "type": "string", "format": "date-time" },
+        "canonicalization": { "type": "string" },
+        "digest_standard": { "type": "string" },
+        "signature_suite": { "type": "string" },
+        "verified": { "type": "boolean" },
+        "resolver_url": { "type": "string", "format": "uri" },
+        "metadata_url": { "type": "string", "format": "uri" },
+        "certificate_url": { "type": "string", "format": "uri" },
+        "archive_status": { "type": ["string", "null"], "enum": ["unconfigured", "pending", "queued", "archived", "failed", null] },
+        "archive_item_url": { "type": ["string", "null"] },
+        "archive_screenshot_url": { "type": ["string", "null"] },
+        "archive_captured_at": { "type": ["string", "null"] },
+        "failover_url": { "type": ["string", "null"] }
+      }
+    },
+    "metrics": {
+      "type": "object",
+      "properties": {
+        "citation_count": { "type": "integer", "minimum": 0 },
+        "citation_source": { "type": "string" },
+        "is_open_access": { "type": "boolean" },
+        "open_access_url": { "type": ["string", "null"] }
+      }
+    },
+    "versions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["version", "change_type", "sha256"],
+        "properties": {
+          "version": { "type": "integer", "minimum": 1 },
+          "change_type": { "type": "string" },
+          "sha256": { "type": ["string", "null"] },
+          "commit_hash": { "type": ["string", "null"] },
+          "parent_commit_hash": { "type": ["string", "null"] },
+          "downstream_pid": { "type": ["string", "null"] },
+          "release_url": { "type": ["string", "null"] },
+          "release_stage": { "type": "string", "enum": ["pre_release", "published", "commercial"] },
+          "c2pa_generator": { "type": ["string", "null"] },
+          "changelog": { "type": ["string", "null"] },
+          "created_at": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

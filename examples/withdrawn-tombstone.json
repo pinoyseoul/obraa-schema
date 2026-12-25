@@ -1,0 +1,83 @@
+{
+  "$schema": "https://obraa.org/schemas/obraa-asset-v1.0.json",
+  "pid": "ark:35919/p1withdrawn2026",
+  "scheme": "ark",
+  "concept_pid": "ark:35919/p1withdrawn2026",
+  "version": 1,
+  "status": "withdrawn",
+  "withdrawal": {
+    "reason": "Withdrawn at author request after duplicate deposit under canonical journal DOI 10.5281/zenodo.11192206.",
+    "withdrawn_at": "2026-08-12T10:15:00Z"
+  },
+  "related_pids": [
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.11192206",
+      "relation": "isIdenticalTo"
+    }
+  ],
+  "resource_type": "Preprint",
+  "access_rights": "metadata_only",
+  "access_rights_uri": "http://purl.org/coar/access_right/c_14cb",
+  "embargo_until": null,
+  "title": "Draft Preliminary Notes on Coastal Salinity Sampling",
+  "release_date": "2026-02-01",
+  "language": "en",
+  "publisher": "Coastal Agronomy Research Consortium",
+  "url": null,
+  "portal_url": "https://obraa.org/dx/ark:35919/p1withdrawn2026",
+  "creators": [
+    {
+      "name": "Elena Villanueva",
+      "type": "person",
+      "orcid": "0000-0002-1825-0097"
+    }
+  ],
+  "rights": {
+    "holder": "Elena Villanueva",
+    "status": "open_license",
+    "license": "CC-BY-4.0",
+    "tdm_reservation": true,
+    "tdm_policy_url": "https://obraa.org/.well-known/tdmrep.json"
+  },
+  "ai_disclosure": "none",
+  "title_chain": {
+    "allocation_mode": "sole",
+    "holders": [
+      {
+        "holder_id": "0000-0002-1825-0097",
+        "name": "Elena Villanueva",
+        "control_percentage": 100
+      }
+    ],
+    "transfers": [
+      {
+        "sequence": 1,
+        "type": "initial_registration",
+        "from_party_id": null,
+        "to_party_id": "0000-0002-1825-0097",
+        "transferred_by_orcid": "0000-0002-1825-0097",
+        "reason": "Genesis deposit prior to withdrawal",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "deed_sha256": null
+      }
+    ]
+  },
+  "integrity": {
+    "sha256": "f19c4b8e2d60a7f3c5e8b1d9a4f2c6e07b3d8a5f1c9e4b2d7a6f0c3e8b5d1a94",
+    "c2pa_generator": null,
+    "registered_at": "2026-02-01T09:00:00Z",
+    "canonicalization": "RFC-8785-JCS",
+    "digest_standard": "RFC-9530",
+    "signature_suite": "ed25519",
+    "verified": true,
+    "resolver_url": "https://n2t.net/ark:35919/p1withdrawn2026",
+    "metadata_url": "https://obraa.org/api/manifest/ark:35919/p1withdrawn2026.json",
+    "certificate_url": "https://dx.obraa.org/ark:35919/p1withdrawn2026?view=certificate",
+    "archive_status": "archived",
+    "archive_item_url": "https://archive.org/details/obraa-ark-35919-p1withdrawn2026",
+    "archive_screenshot_url": null,
+    "archive_captured_at": "2026-02-01T09:02:10Z",
+    "failover_url": null
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "$schema": "https://obraa.org/schemas/obraa-asset-v1.0.json",
+  "pid": "ark:35919/p1obra2026",
+  "scheme": "ark",
+  "concept_pid": "ark:35919/p1obra2026",
+  "version": 1,
+  "status": "active",
+  "related_pids": [
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.11192206",
+      "relation": "sameAs"
+    }
+  ],
+  "resource_type": "Preprint",
+  "access_rights": "open",
+  "access_rights_uri": "http://purl.org/coar/access_right/c_abf2",
+  "embargo_until": null,
+  "title": "Salt-Tolerant Rice Phenotyping in Coastal Visayas Agroecosystems",
+  "description": "Field phenotyping and salinity-stress dataset evaluating coastal rice cultivars across smallholder plots in the Visayas archipelago.",
+  "release_date": "2026-03-15",
+  "language": "en",
+  "publisher": "Coastal Agronomy Research Consortium",
+  "published_in": "Visayas Open Preprint Series",
+  "url": "https://repo.example.edu/pub/salt-tolerant-rice-visayas",
+  "portal_url": "https://obraa.org/dx/ark:35919/p1obra2026",
+  "creators": [
+    {
+      "name": "Elena Villanueva",
+      "type": "person",
+      "orcid": "0000-0002-1825-0097",
+      "affiliation": {
+        "name": "Coastal Agronomy Research Consortium",
+        "ror": "https://ror.org/02y3ad647"
+      }
+    }
+  ],
+  "rights": {
+    "holder": "Elena Villanueva",
+    "status": "open_license",
+    "license": "CC-BY-4.0",
+    "tdm_reservation": true,
+    "tdm_policy_url": "https://obraa.org/.well-known/tdmrep.json"
+  },
+  "ai_disclosure": "none",
+  "title_chain": {
+    "allocation_mode": "sole",
+    "holders": [
+      {
+        "holder_id": "0000-0002-1825-0097",
+        "name": "Elena Villanueva",
+        "control_percentage": 100
+      }
+    ],
+    "transfers": [
+      {
+        "sequence": 1,
+        "type": "initial_registration",
+        "from_party_id": null,
+        "to_party_id": "0000-0002-1825-0097",
+        "transferred_by_orcid": "0000-0002-1825-0097",
+        "reason": "Genesis preprint deposit",
+        "timestamp": "2026-03-15T08:00:00Z",
+        "deed_sha256": null
+      }
+    ]
+  },
+  "integrity": {
+    "sha256": "8c5d9f7b2a41e6c0d3f8a1b9e5c2d7f04a8e3b6c1d9f2a5e7b0c4d8e1f3a6b92",
+    "c2pa_generator": null,
+    "registered_at": "2026-03-15T08:00:00Z",
+    "canonicalization": "RFC-8785-JCS",
+    "digest_standard": "RFC-9530",
+    "signature_suite": "ed25519",
+    "verified": true,
+    "resolver_url": "https://n2t.net/ark:35919/p1obra2026",
+    "metadata_url": "https://obraa.org/api/manifest/ark:35919/p1obra2026.json",
+    "certificate_url": "https://dx.obraa.org/ark:35919/p1obra2026?view=certificate",
+    "archive_status": "archived",
+    "archive_item_url": "https://archive.org/details/obraa-ark-35919-p1obra2026",
+    "archive_screenshot_url": null,
+    "archive_captured_at": "2026-03-15T08:02:14Z",
+    "failover_url": "https://web.archive.org/web/https://repo.example.edu/pub/salt-tolerant-rice-visayas"
+  },
+  "versions": [
+    {
+      "version": 1,
+      "change_type": "genesis",
+      "sha256": "8c5d9f7b2a41e6c0d3f8a1b9e5c2d7f04a8e3b6c1d9f2a5e7b0c4d8e1f3a6b92",
+      "commit_hash": "a1b2c3d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef0",
+      "parent_commit_hash": null,
+      "downstream_pid": "10.5281/zenodo.11192206",
+      "release_url": "https://repo.example.edu/pub/salt-tolerant-rice-visayas",
+      "release_stage": "published",
+      "c2pa_generator": null,
+      "changelog": "Initial preprint release",
+      "created_at": "2026-03-15T08:00:00Z"
+    }
+  ]
+}
