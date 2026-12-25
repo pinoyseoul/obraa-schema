@@ -1,0 +1,41 @@
+{
+  "title": "OBRAA Asset Schema: Public JSON Schema and DataCite 4.6 Crosswalk",
+  "upload_type": "software",
+  "access_right": "open",
+  "language": "eng",
+  "license": "apache-2.0",
+  "creators": [
+    {
+      "name": "Ang, Nash",
+      "affiliation": "OBRAA",
+      "orcid": "0009-0001-7920-4027"
+    }
+  ],
+  "description": "Academic repositories and creative archives describe works with incompatible metadata formats, making it hard to carry rights, AI disclosure, and file verification data across platforms.\n\nThis package ships the public OBRAA v1.0 JSON Schema in both Draft 2020-12 and a flat Draft-04 copy for EOSC MSCR, paired with a DataCite 4.6 SSSOM crosswalk and validated sample records for research preprints, audiovisual works, and sound recordings.",
+  "keywords": [
+    "JSON Schema",
+    "DataCite 4.6",
+    "SSSOM",
+    "EOSC MSCR",
+    "metadata crosswalk",
+    "W3C TDMRep",
+    "open infrastructure",
+    "OBRAA"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/pinoyseoul/obraa-schema",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://obraa.org/schemas/obraa-asset-v1.0.json",
+      "relation": "isDescribedBy"
+    },
+    {
+      "identifier": "https://schema.datacite.org/meta/kernel-4.6/",
+      "relation": "references"
+    }
+  ],
+  "notes": "Includes canonical JSON Schema Draft 2020-12, flat Draft-04 copy for EOSC MSCR, DataCite 4.6 SSSOM crosswalk, and validated academic and creative examples. Archived in Software Heritage under Save Request #2805343."
+}
