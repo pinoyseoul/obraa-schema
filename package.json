@@ -1,7 +1,7 @@
 {
   "name": "obraa-schema",
   "version": "1.0.0",
-  "description": "Public JSON Schema (2020-12 and MSCR draft-04) and validated examples for OBRAA Asset Authenticity and Rights Manifests.",
+  "description": "Public JSON Schema (2020-12 and MSCR draft-04) and validated examples for Open Bond for Rights and Asset Authenticity (OBRAA).",
   "license": "Apache-2.0",
   "type": "module",
   "exports": {
