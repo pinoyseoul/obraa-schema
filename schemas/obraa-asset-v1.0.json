@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://obraa.org/schemas/obraa-asset-v1.0.json",
-  "title": "OBRAA Asset Authenticity and Rights Manifest",
+  "title": "Open Bond for Rights and Asset Authenticity (OBRAA) Asset Manifest",
   "description": "Dual-industry persistent identifier, provenance, Chain of Title, and AI scraping consent schema for both Academic IP and Creative IP.",
   "type": "object",
   "required": [
