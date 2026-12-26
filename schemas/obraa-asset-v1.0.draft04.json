@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-04/schema#",
   "id": "https://obraa.org/schemas/obraa-asset-v1.0.draft04.json",
-  "title": "OBRAA Asset Authenticity and Rights Manifest (Draft-04 Companion)",
+  "title": "Open Bond for Rights and Asset Authenticity (OBRAA) Asset Manifest (Draft-04 Companion)",
   "description": "Flat JSON Schema draft-04 companion for EOSC MSCR compatibility, matching https://obraa.org/schemas/obraa-asset-v1.0.json without combinators (allOf, oneOf, anyOf, not).",
   "type": "object",
   "required": [
