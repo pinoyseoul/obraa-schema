@@ -6,6 +6,8 @@ JSON Schema definitions, DataCite 4.6 SSSOM crosswalk, and validated manifest ex
 
 - Canonical `$id`: `https://obraa.org/schemas/obraa-asset-v1.0.json`
 - Draft-04 companion (EOSC MSCR compatible): [`schemas/obraa-asset-v1.0.draft04.json`](schemas/obraa-asset-v1.0.draft04.json)
+- Zenodo Concept DOI: `https://doi.org/10.5281/zenodo.25638337`
+- FAIRsharing Record: `https://fairsharing.org/9568`
 - License: Apache-2.0 (schemas and examples), CC BY 4.0 (documentation), CC0-1.0 (SSSOM crosswalk)
 
 ## Repository Layout
