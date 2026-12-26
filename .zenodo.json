@@ -33,6 +33,10 @@
       "relation": "isDescribedBy"
     },
     {
+      "identifier": "https://fairsharing.org/9568",
+      "relation": "isDescribedBy"
+    },
+    {
       "identifier": "https://schema.datacite.org/meta/kernel-4.6/",
       "relation": "references"
     }
