@@ -2,7 +2,7 @@
   "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
   "@type": "SoftwareSourceCode",
   "name": "obraa-schema",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "Public JSON Schema (draft/2020-12 and flat draft-04 companion) and validated examples for Open Bond for Rights and Asset Authenticity (OBRAA).",
   "identifier": "https://doi.org/10.5281/zenodo.25638337",
   "license": "https://spdx.org/licenses/Apache-2.0",
