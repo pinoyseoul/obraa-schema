@@ -18,6 +18,8 @@
     }
   ],
   "resource_type": "Audiovisual",
+  "resource_type_uri": "http://purl.org/coar/resource_type/c_12ce",
+  "resource_class": "Film",
   "access_rights": "restricted",
   "access_rights_uri": "http://purl.org/coar/access_right/c_16ec",
   "embargo_until": null,
@@ -44,6 +46,10 @@
       "type": "person",
       "orcid": "0000-0001-5109-3700"
     }
+  ],
+  "subjects": [
+    "Documentary Film",
+    "Southeast Asian Cinema"
   ],
   "rights": {
     "holder": "Archipelago Documentary Collective",

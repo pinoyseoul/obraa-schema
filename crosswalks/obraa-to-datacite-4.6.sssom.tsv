@@ -3,6 +3,7 @@
 #   datacite: https://schema.datacite.org/meta/kernel-4.6/metadata.xsd#
 #   dcterms: http://purl.org/dc/terms/
 #   coar: http://purl.org/coar/access_right/
+#   coar_rt: http://purl.org/coar/resource_type/
 #   tdm: http://www.w3.org/ns/tdmrep#
 #   skos: http://www.w3.org/2004/02/skos/core#
 #   semapv: https://w3id.org/semapv/vocab/
@@ -26,3 +27,9 @@ obraa:rights.tdm_reservation	TDM Reservation	skos:exactMatch	tdm:reservation	W3C
 obraa:rights.tdm_policy_url	TDM Policy URL	skos:exactMatch	tdm:policy	W3C TDMRep Policy	semapv:ManualMappingCuration	URI pointing to machine-readable TDM policy
 obraa:url	Host URL	skos:closeMatch	dcterms:identifier	Landing Page URL	semapv:ManualMappingCuration	Canonical host landing page or release address
 obraa:integrity.sha256	SHA-256 Digest	skos:relatedMatch	datacite:descriptions	TechnicalInfo Digest	semapv:ManualMappingCuration	64-char hex SHA-256 aligned with RFC 9530 Content-Digest
+obraa:resource_type_uri	Resource Type URI	skos:exactMatch	coar_rt:resource_type	COAR Resource Type	semapv:ManualMappingCuration	Machine-actionable COAR Resource Type URI aligned with OpenAIRE Guidelines v4
+obraa:resource_class	Resource Class	skos:broadMatch	datacite:resourceTypeGeneral	OBRAA 8-Class Rollup	semapv:ManualMappingCuration	Canonical 8-class rollup (Publication, Film, Audio, Visual, Software, Dataset, Patent, Other)
+obraa:creators.role	Creator Role	skos:closeMatch	datacite:contributorType	DataCite Role	semapv:ManualMappingCuration	Scholarly or creative role (Author, Editor, Director, Composer, Inventor, Developer)
+obraa:subjects	Subjects	skos:exactMatch	datacite:subjects	DataCite Subjects	semapv:ManualMappingCuration	Subject headings or keywords; also maps to dcterms:subject
+obraa:funding	Funding References	skos:exactMatch	datacite:fundingReferences	DataCite FundingReferences	semapv:ManualMappingCuration	Funder name, ROR identifier, award number, and award URI
+obraa:integrity.c2pa_generator	C2PA Claim Generator	skos:relatedMatch	datacite:descriptions	TechnicalInfo C2PA	semapv:ManualMappingCuration	C2PA 2.x claim generator metadata extracted from embedded asset manifest

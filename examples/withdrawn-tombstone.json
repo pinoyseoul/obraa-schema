@@ -17,6 +17,8 @@
     }
   ],
   "resource_type": "Preprint",
+  "resource_type_uri": "http://purl.org/coar/resource_type/c_816b",
+  "resource_class": "Publication",
   "access_rights": "metadata_only",
   "access_rights_uri": "http://purl.org/coar/access_right/c_14cb",
   "embargo_until": null,

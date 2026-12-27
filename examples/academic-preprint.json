@@ -13,6 +13,8 @@
     }
   ],
   "resource_type": "Preprint",
+  "resource_type_uri": "http://purl.org/coar/resource_type/c_816b",
+  "resource_class": "Publication",
   "access_rights": "open",
   "access_rights_uri": "http://purl.org/coar/access_right/c_abf2",
   "embargo_until": null,
@@ -34,6 +36,11 @@
         "ror": "https://ror.org/02y3ad647"
       }
     }
+  ],
+  "subjects": [
+    "Agronomy",
+    "Coastal Ecosystems",
+    "Salinity Stress"
   ],
   "rights": {
     "holder": "Elena Villanueva",

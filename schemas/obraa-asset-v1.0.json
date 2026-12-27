@@ -11,7 +11,10 @@
     "concept_pid",
     "status",
     "resource_type",
+    "resource_type_uri",
+    "resource_class",
     "access_rights",
+    "access_rights_uri",
     "title",
     "release_date",
     "creators",
@@ -58,21 +61,45 @@
         "properties": {
           "scheme": { "type": "string" },
           "identifier": { "type": "string" },
-          "relation": { "type": "string", "enum": ["sameAs", "isIdenticalTo", "isVersionOf"] }
+          "relation": {
+            "type": "string",
+            "enum": [
+              "sameAs",
+              "isIdenticalTo",
+              "isVersionOf",
+              "isPartOf",
+              "hasPart",
+              "isSupplementTo",
+              "isSupplementedBy",
+              "isDerivedFrom",
+              "cites",
+              "isCitedBy"
+            ]
+          }
         }
       }
     },
     "resource_type": {
       "type": "string",
-      "description": "DataCite 4.6 resourceTypeGeneral controlled vocabulary extended with Patent, mapped across 8 canonical classes (Publication, Film, Audio, Visual, Software, Dataset, Patent, Other).",
+      "description": "DataCite 4.6 and 4.7 resourceTypeGeneral controlled vocabulary extended with Patent, mapped across 8 canonical classes (Publication, Film, Audio, Visual, Software, Dataset, Patent, Other).",
       "enum": [
         "Audiovisual", "Award", "Book", "BookChapter", "Collection", "ComputationalNotebook",
         "ConferencePaper", "ConferenceProceeding", "DataPaper", "Dataset", "Dissertation",
         "Event", "Image", "Instrument", "InteractiveResource", "Journal", "JournalArticle",
-        "Model", "OutputManagementPlan", "Patent", "PeerReview", "PhysicalObject", "Preprint",
-        "Project", "Report", "Service", "Software", "Sound", "Standard", "StudyRegistration",
-        "Text", "Workflow", "Other"
+        "Model", "OutputManagementPlan", "Patent", "PeerReview", "PhysicalObject", "Poster",
+        "Preprint", "Presentation", "Project", "Report", "Service", "Software", "Sound",
+        "Standard", "StudyRegistration", "Text", "Workflow", "Other"
       ]
+    },
+    "resource_type_uri": {
+      "type": "string",
+      "format": "uri",
+      "description": "COAR Resource Types controlled vocabulary URI aligned with OpenAIRE Guidelines v4."
+    },
+    "resource_class": {
+      "type": "string",
+      "description": "Canonical OBRAA 8-class rollup corresponding to institutional ARK shoulders (p1, v1, a1, m1, s1, d1, p2, z1).",
+      "enum": ["Publication", "Film", "Audio", "Visual", "Software", "Dataset", "Patent", "Other"]
     },
     "access_rights": {
       "type": "string",
@@ -119,6 +146,7 @@
         "properties": {
           "name": { "type": "string" },
           "type": { "type": "string", "enum": ["person", "organization"] },
+          "role": { "type": "string" },
           "orcid": { "type": "string" },
           "isni": { "type": "string" },
           "affiliation": {
@@ -131,6 +159,25 @@
               "lei": { "type": "string", "pattern": "^[0-9A-Z]{20}$" }
             }
           }
+        }
+      }
+    },
+    "subjects": {
+      "type": "array",
+      "description": "Subject headings, keywords, or discipline tags associated with the work.",
+      "items": { "type": "string" }
+    },
+    "funding": {
+      "type": "array",
+      "description": "Grant and funding references supporting the work.",
+      "items": {
+        "type": "object",
+        "required": ["funder_name"],
+        "properties": {
+          "funder_name": { "type": "string" },
+          "funder_ror": { "type": "string" },
+          "award_number": { "type": "string" },
+          "award_uri": { "type": "string", "format": "uri" }
         }
       }
     },
