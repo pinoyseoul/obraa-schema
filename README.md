@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25638337.svg)](https://doi.org/10.5281/zenodo.25638337)
 
-JSON Schema definitions, DataCite 4.6 SSSOM crosswalk, and validated manifest examples for Open Bond for Rights and Asset Authenticity (OBRAA) manifests (`v1.0`).
+JSON Schema definitions, DataCite SSSOM crosswalk, and validated manifest examples for Open Bond for Rights and Asset Authenticity (OBRAA) manifests (`v1.0`).
 
 - Canonical `$id`: `https://obraa.org/schemas/obraa-asset-v1.0.json`
 - Draft-04 companion (EOSC MSCR compatible): [`schemas/obraa-asset-v1.0.draft04.json`](schemas/obraa-asset-v1.0.draft04.json)
@@ -16,7 +16,7 @@ JSON Schema definitions, DataCite 4.6 SSSOM crosswalk, and validated manifest ex
 | :--- | :--- |
 | `schemas/obraa-asset-v1.0.json` | Canonical JSON Schema (`draft/2020-12`), mirrored from `obraa.org` |
 | `schemas/obraa-asset-v1.0.draft04.json` | Flat `draft-04` companion without `allOf`/`oneOf`/`anyOf`/`not` |
-| `crosswalks/obraa-to-datacite-4.6.sssom.tsv` | SSSOM mapping table to DataCite 4.6, Dublin Core, COAR, and W3C TDMRep |
+| `crosswalks/obraa-to-datacite.sssom.tsv` | SSSOM mapping table to DataCite, Dublin Core, COAR, and W3C TDMRep |
 | `examples/academic-preprint.json` | Active scholarly preprint (ARK + Zenodo DOI, ORCID, ROR, CC-BY-4.0) |
 | `examples/creative-audiovisual.json` | Active audiovisual work (ARK + ISAN/EIDR, ISNI, C2PA, shared splits) |
 | `examples/withdrawn-tombstone.json` | Withdrawn record (`status: "withdrawn"`, HTTP 410 tombstone metadata) |
@@ -31,7 +31,7 @@ JSON Schema definitions, DataCite 4.6 SSSOM crosswalk, and validated manifest ex
 | :--- | :--- |
 | `pid`, `scheme` | 12 persistent identifier schemes: `ark`, `doi`, `handle`, `eidr`, `isan`, `isrc`, `ismn`, `isbn`, `issn`, `swhid`, `urn`, `arxiv` |
 | `related_pids` | DataCite `relationType` / Schema.org (`sameAs`, `isIdenticalTo`, `isVersionOf`) |
-| `resource_type` | DataCite 4.6 `resourceTypeGeneral` controlled vocabulary, extended with `Patent` |
+| `resource_type` | DataCite `resourceTypeGeneral` controlled vocabulary, extended with `Patent` |
 | `access_rights`, `access_rights_uri` | COAR Access Rights Vocabulary (`open`, `restricted`, `embargoed`, `metadata_only`) |
 | `creators[].orcid`, `isni`, `affiliation.ror`, `wikidata`, `lei` | ORCID, ISNI, ROR, Wikidata, ISO 17442 LEI |
 | `rights.tdm_reservation`, `rights.tdm_policy_url` | W3C TDM Reservation Protocol (`TDMRep`) |

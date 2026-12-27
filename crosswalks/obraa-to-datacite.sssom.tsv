@@ -7,13 +7,13 @@
 #   tdm: http://www.w3.org/ns/tdmrep#
 #   skos: http://www.w3.org/2004/02/skos/core#
 #   semapv: https://w3id.org/semapv/vocab/
-# mapping_set_id: https://obraa.org/schemas/crosswalks/obraa-to-datacite-4.6.sssom.tsv
-# mapping_set_title: OBRAA Asset v1.0 to DataCite 4.6 and Dublin Core Crosswalk
+# mapping_set_id: https://obraa.org/schemas/crosswalks/obraa-to-datacite.sssom.tsv
+# mapping_set_title: OBRAA Asset v1.0 to DataCite and Dublin Core Crosswalk
 # license: https://creativecommons.org/publicdomain/zero/1.0/
 subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification	comment
 obraa:pid	Persistent Identifier	skos:exactMatch	datacite:identifier	DataCite Identifier	semapv:ManualMappingCuration	Canonical PID across 12 supported schemes (ARK, DOI, Handle, EIDR, ISAN, ISRC, ISMN, ISBN, ISSN, SWHID, URN, arXiv)
 obraa:related_pids	Related PIDs	skos:closeMatch	datacite:relatedIdentifiers	DataCite RelatedIdentifiers	semapv:ManualMappingCuration	Maps sameAs, isIdenticalTo, and isVersionOf across external registries
-obraa:resource_type	Resource Type	skos:exactMatch	datacite:resourceTypeGeneral	DataCite resourceTypeGeneral	semapv:ManualMappingCuration	DataCite 4.6 controlled vocabulary extended with Patent
+obraa:resource_type	Resource Type	skos:exactMatch	datacite:resourceTypeGeneral	DataCite resourceTypeGeneral	semapv:ManualMappingCuration	DataCite controlled vocabulary extended with Patent
 obraa:title	Title	skos:exactMatch	datacite:titles	DataCite Titles	semapv:ManualMappingCuration	Also maps to dcterms:title
 obraa:description	Description	skos:exactMatch	datacite:descriptions	DataCite Descriptions	semapv:ManualMappingCuration	Abstract or plain-text description; maps to dcterms:description
 obraa:release_date	Release Date	skos:closeMatch	datacite:dates	DataCite Issued Date	semapv:ManualMappingCuration	ISO 8601 date (YYYY-MM-DD); maps to dcterms:issued

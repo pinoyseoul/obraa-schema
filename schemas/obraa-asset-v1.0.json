@@ -81,7 +81,7 @@
     },
     "resource_type": {
       "type": "string",
-      "description": "DataCite 4.6 and 4.7 resourceTypeGeneral controlled vocabulary extended with Patent, mapped across 8 canonical classes (Publication, Film, Audio, Visual, Software, Dataset, Patent, Other).",
+      "description": "DataCite resourceTypeGeneral controlled vocabulary extended with Patent, mapped across 8 canonical classes (Publication, Film, Audio, Visual, Software, Dataset, Patent, Other).",
       "enum": [
         "Audiovisual", "Award", "Book", "BookChapter", "Collection", "ComputationalNotebook",
         "ConferencePaper", "ConferenceProceeding", "DataPaper", "Dataset", "Dissertation",

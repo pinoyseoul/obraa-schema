@@ -88,7 +88,7 @@ for (const [label, badDoc] of negativeCases) {
 }
 
 // 5. Verify SSSOM crosswalk TSV structure and strict CURIE prefix declarations
-const sssomRawLines = fs.readFileSync(path.join(rootDir, 'crosswalks/obraa-to-datacite-4.6.sssom.tsv'), 'utf8')
+const sssomRawLines = fs.readFileSync(path.join(rootDir, 'crosswalks/obraa-to-datacite.sssom.tsv'), 'utf8')
   .split(/\r?\n/)
 const declaredPrefixes = new Set()
 let inCurieMap = false
